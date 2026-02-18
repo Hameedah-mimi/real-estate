@@ -95,7 +95,7 @@ header {
   color: antiquewhite;
   padding: 50px;
   text-align: center;
-  width: 1245px;
+  width: auto;
 }
 .footer-links {
   list-style: none;
